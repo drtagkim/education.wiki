@@ -216,3 +216,17 @@ score_less <- score[ score < mean(score) ]
 print(score_less)
 print(which( score < mean(score) )) #해당 벡터의 위치값을 가져온다.
 ```
+
+### 샘플링
+```
+sample(10) #1부터 10까지 원소로 구성된 벡터에서 무작위로 숫자를 뽑아서 새로 벡터를 만든다.
+x1 <- letters #알파벳 소문자로 구성된 벡터 letters, R에 내장되어 있는 데이터다.
+x2 <- x1[1:5] #부분 벡터
+print(x2)
+x3 <- x2[sample(length(x2))]
+print(x3) #결과적으로 문자가 랜덤하게 뒤섞였다. 샘플링이라고 한다.
+for(i in 1:10) print(sample(LETTERS,3)) #반복문 for() 1부터 10까지 10번 반복적으로 i값을 업데이트 한다.
+for(i in 1:10) print(i) #결과를 관찰하자.
+for(i in 2:11) print(i+10) #결과를 관찰하자.
+```
+참고로 반복문 for()는 다소 느리기 때문에 빅데이터를 다룰 때는 적합하지 않다. 
