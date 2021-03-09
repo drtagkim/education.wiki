@@ -143,5 +143,6 @@ print(mean(x1)*4) #평균에 원소의 길이를 곱하면 sum(x1)과 같다.
 print(sum(x1)) #수식에서 당연한 결과
 x3 <- rep(mean(x1),length(x1))
 print(x3) #평균은 대표값이다. 길이는 같고, 원소의 값도 같다.
-mean(c(1:5,NA,NA),na.rm=TRUE) #c는 서로 다른 벡터를 연결하여 벡터를 만들 수 있다. c(c(1,2,3,4,5),NA,NA) == c(1,2,3,4,5,NA,NA)
+mean(c(1:5,NA,NA),na.rm=TRUE) #c는 서로 다른 벡터를 연결하여 벡터를 만들 수 있다. 
+#c(c(1,2,3,4,5),NA,NA) == c(1,2,3,4,5,NA,NA)
 ```
