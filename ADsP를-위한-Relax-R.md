@@ -181,3 +181,38 @@ print(x1)
 print(x1[4]) #위치가 맞지 않으면 NA를 반환한다.
 print(is.na(x1[4])) #NA인지 확인하는 is.na()를 썼다. NA라면 TRUE, 그렇지 않으면 FALSE
 ```
+## 부분 벡터
+```
+x1 <- 1:10
+x2 <- x1[1:5] #원소의 위치를 벡터로 지정했다.
+x3 <- x1[6:10] #6부터 10까지 5개의 원소, x1의 부분 벡터인 x3
+length(x1)
+length(x2)
+length(x3)
+x4 <- x1[c(1,3,5,7,9)]*100 #사실 원소 위치에 해당하는 벡터를 넣어준 것이다.
+print(x4)
+print(x1<=5) #논리 벡터를 출력한다. <=는 작거나 같다는 논리 연산이다.
+x5 <- x1[x1<=5] #TRUE, FALSE로 이루어진 논리벡터로 값을 고를 수 있다. 
+print(x5) #TRUE에 해당하는 것만 부분 벡터로 출력된다.
+```
+이처럼 R에서는 자료의 값을 저장한 공간(혹은 변수 variable)을 기본적으로 벡터(vector)라고 부른다.
+
+### 다양한 논리 연산
+```
+x1 <- 1:10
+x1 == 5 #같다
+x1 < 5 #작다
+x1 > 5 #크다
+x1 <=5 #작거나 같다
+x1 >=6 #크거나 같다
+x1 != 5 #다르다
+```
+6명 성적 중에 평균에 미치지 못한 학생 점수를 부분 벡터로 획득하라.
+```
+score <- c(Kim1=10,Lee1=50,Park1=70,Kim2=60,Lee2=30,Park2=15) #원소의 이름을 지정할 수 있다.
+score_names <- names(score) #원소의 이름을 반환받는다.
+print(score_names)
+score_less <- score[ score < mean(score) ]
+print(score_less)
+print(which( score < mean(score) )) #해당 벡터의 위치값을 가져온다.
+```
